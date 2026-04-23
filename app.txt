@@ -1,0 +1,8 @@
+Por que não devemos fazer vários tipos de alterações em um único commit?
+
+Fazer vários tipos de alterações em um único commit mistura correções de bugs novas funcionalides
+e refatoração de codigo e uma má pratica por que quebra a rastreabilidade, dificulta o trabalho em equipe
+e aumenta os riscos de segurança no codigo.
+
+alterando o app.txt  para testa nova branch
+(Nova-funcionalidade) simulando melhoria.
