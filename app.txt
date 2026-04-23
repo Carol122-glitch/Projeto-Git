@@ -1,3 +1,5 @@
+Criação do arquivo app
+
 Por que não devemos fazer vários tipos de alterações em um único commit?
 
 Fazer vários tipos de alterações em um único commit mistura correções de bugs novas funcionalides
@@ -6,3 +8,5 @@ e aumenta os riscos de segurança no codigo.
 
 alterando o app.txt  para testa nova branch
 (Nova-funcionalidade) simulando melhoria.
+
+SIMULA MELHORIA
